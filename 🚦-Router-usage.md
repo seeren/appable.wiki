@@ -1,4 +1,4 @@
-* Associate a Component to an url using the RouterComponent
+### Associate a Component to an url
 
 ```js
 RouterComponent
@@ -7,7 +7,7 @@ RouterComponent
   .run(new AppComponent)
 ```
 
-* Navigate to a component
+### Navigate to a component
 
 ```js
 RouterComponent.navigate('foo');
@@ -17,18 +17,18 @@ RouterComponent.navigate('foo');
 RouterComponent.navigate('bar', { id: 7 });
 ```
 
-* Retrieve curent route parameter
+### Retrieve curent route parameter
 
 ```js
 const id = RouterComponent.get('id');
 ```
-* Retrieve curent route
+### Retrieve curent route
 
 ```js
 const route = RouterComponent.get();
 ```
 
-* Run a component
+### Run a component
 
 You can run the component you want but his selector have to be found in the index.html
 
