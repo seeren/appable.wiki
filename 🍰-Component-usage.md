@@ -32,6 +32,15 @@ export class FooComponent extends Component {
 }
 ```
 
+**You can update programaticly a component template**
+
+```js
+increment() {
+  this.counter++;
+  this.update();
+}
+```
+
 ### Style
 
 A scss file is linked to component
