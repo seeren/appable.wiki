@@ -11,7 +11,7 @@ Template use es6 strings with access to attributes and methods, he is updated if
 
 ### Component
 
-`Component` have at least a selecto, template and style file
+`Component` have at least a selector, template and style file
 
 ```js
 import { Component } from "appable";
