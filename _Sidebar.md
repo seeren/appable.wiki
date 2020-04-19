@@ -3,14 +3,14 @@
 * [Build](./📦-Build)
 * [Test](./📦-Test)
 
+[🚦 Router](./🚦-Router-usage)
+
 🍰 Component
 * [Creation](./🍰-Component-creation)
 * [Usage](./🍰-Component-usage)
     * [Child](./🍰-Component-child)
     * [Template](./🍰-Component-template)
     * [Hook](./🍰-Component-hook)
-
-[🚦 Router](./🚦-Router-usage)
 
 💫 Service
 * [Creation](./💫-Service-creation)
