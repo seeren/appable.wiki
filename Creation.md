@@ -1,4 +1,4 @@
-## Create a project 
+## New project 
 
 For global installation
 
