@@ -11,3 +11,7 @@ ___
     * [Hook](./🍰-Component-hook)
 ___
 [🚦 Router](./🚦-Router-usage)
+___
+💫 Service
+* [Creation](./💫-Service-creation)
+* [Usage](./💫-Service-usage)
