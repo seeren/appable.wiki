@@ -1,45 +1,25 @@
-Template, coponent and style principle
-
-### Template
-
-Template use es6 strings with access to attributes and methods, he is updated if an event return a value
-
-```html
-<h1>
-    ${counter}
-</h1>
-<button onclick="increment()">Click</button>
-```
-
-### Component
-
-`Component` have at least a selecto, template and style file
+Components can embed childs
 
 ```js
-import { Component } from "appable";
-import template from "./foo.component.html";
-import "./foo.component.scss";
-
 export class FooComponent extends Component {
 
   constructor() {
-    super({ selector: "foo", template: template });
-    this.counter = 0;
-  }
-
-  increment() {
-    return this.counter++;
+    super({ selector: "foo", template: template, components: [
+          new BarComponent,
+          new BazComponent,
+        ]
+    });
   }
 
 }
 ```
 
-### Style
+For display them, nothing to do, they will be added at the end of the template by default. You can also control their position
 
-A scss file is linked to component
-
-```scss
-foo {
-    background: chocolate;
-}
+```html
+<h1>Foo template</h1>
+<div>
+    <bar></bar>
+    <baz></baz>
+</div>
 ```
