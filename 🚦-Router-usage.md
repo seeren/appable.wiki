@@ -1,3 +1,5 @@
+<img  src="https://user-images.githubusercontent.com/17710028/78450375-70e16d00-767e-11ea-9bda-8a297aac2395.gif"  align="right" width="35%">  
+
 ### Associate a Component to an url
 
 ```js
