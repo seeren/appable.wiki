@@ -1,4 +1,4 @@
-* Interpollation
+## Interpollation
 
 ```html
 <h1>${ counter}</h1>
