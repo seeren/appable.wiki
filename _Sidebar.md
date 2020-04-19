@@ -5,3 +5,4 @@
 
 🍰 Component
 * [Creation](./Component-creation)
+* [Usage](./Component-usage)
