@@ -1,7 +1,7 @@
 📦 Project
-* [Creation](./Creation)
-* [Build](./Build)
-* [Test](./Test)
+* [Creation](./📦-Creation)
+* [Build](./📦-Build)
+* [Test](./📦-Test)
 
 🍰 Component
 * [Creation](./Component-creation)
