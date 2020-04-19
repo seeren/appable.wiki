@@ -1,10 +1,21 @@
 ## 🍰 Usage
 
-Component and template principles.
+Component and template principles
+
+### Template
+
+Template use es6 strings with access to component attributes and methods, he is updated if an event return a value
+
+```html
+<h1>
+    ${counter}
+</h1>
+<button onclick="increment()">Click</button>
+```
 
 ### Component
 
-Component have at least a **selector** and a **template** and a **style** file.
+Component have at least a **selector**, **template** and **style** file
 
 ```js
 import { Component } from "appable";
@@ -25,16 +36,12 @@ export class FooComponent extends Component {
 }
 ```
 
-### Template
+### Style
 
-`Template` use ES6 strings with access to attributes and methods
+A scss file is linked to component
 
-*foo.component.html*
-```html
-<!-- Interpollate "counter" attribute -->
-<h1>${counter}</h1>
-
-<!-- Trigger "increment" method -->
-<button onclick="increment()">Click</button>
+```scss
+foo {
+    background: chocolate;
+}
 ```
-Component is updated if an event handler return a value
