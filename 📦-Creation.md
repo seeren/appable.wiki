@@ -1,5 +1,3 @@
-## 📦 New project 
-
 For global installation
 
 ```bash
