@@ -3,6 +3,8 @@
 * [Build](./📦-Build)
 * [Test](./📦-Test)
 ___
+[📜 Scripts](./📜-Scripts)
+___
 🍰 Component
 * [Creation](./🍰-Component-creation)
 * [Usage](./🍰-Component-usage)
