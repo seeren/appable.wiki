@@ -15,4 +15,6 @@ Send coverage report to coveralls
 npm run test:coveralls
 ```
 
+___
+
 [Travis](https://travis-ci.org/) configuration is setup for pass tests and push report to [Coveralls](https://coveralls.io/) after a build success
