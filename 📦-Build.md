@@ -1,10 +1,10 @@
-## 💻 Web Browser
+### Web Browser
 
 ```
 npm run start
 ```
 
-## 📱 Device
+### Device
 
 Install android
 
