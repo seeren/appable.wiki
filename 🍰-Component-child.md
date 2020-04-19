@@ -23,3 +23,11 @@ For display them, nothing to do, they will be added at the end of the template b
     <baz></baz>
 </div>
 ```
+
+**You can attach or detach programmaticly child component**
+
+```js
+const bar = new BarComponent();
+this.attach(bar);
+this.detach(bar);
+```
