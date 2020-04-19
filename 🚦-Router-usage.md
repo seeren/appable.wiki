@@ -51,4 +51,6 @@ Hello app
 <router></router>
 ```
 
+___
+
 By default the first component will be rendered but rewrited URL is allowed and matching component will be routed
