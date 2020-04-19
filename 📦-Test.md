@@ -1,7 +1,5 @@
 <img  src="https://user-images.githubusercontent.com/17710028/78450368-645d1480-767e-11ea-88db-8d127c79ae2c.jpg"  align="right" width="35%">
 
-## ⛏️ Pass
-
 ```bash
 npm test
 ```
