@@ -1,4 +1,4 @@
-## New project 
+## 📦 New project 
 
 For global installation
 
