@@ -6,6 +6,6 @@
 🍰 Component
 * [Creation](./🍰-Component-creation)
 * [Usage](./🍰-Component-usage)
-* [Child](./🍰-Component-child)
-* [Template](./🍰-Component-template)
-* [Hook](./🍰-Component-hook)
+    * [Child](./🍰-Component-child)
+    * [Template](./🍰-Component-template)
+    * [Hook](./🍰-Component-hook)
