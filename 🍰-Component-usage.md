@@ -1,3 +1,5 @@
+> To use your component, [route it with the RouterComponent](./🚦-Router-usage) or [embed it as a child](./🍰-Component-child)
+
 ### Template
 
 Template use es6 strings with access to attributes and methods, he is updated if an event return a value
