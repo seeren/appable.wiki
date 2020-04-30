@@ -1,5 +1,4 @@
-Table Of Content
-___
+Table of content
 
 * 📦 [Project](./📦-Project)
    * [Creation](./📦-Creation)
