@@ -4,10 +4,16 @@ For global installation
 appable generate component foo
 ```
 
-For local installation
+For local installation using script
 
 ```bash
-npm run appable generate component foo
+npm run appable new my-app
+```
+
+For local installation using npx
+
+```bash
+npx appable new my-app
 ```
 
 Following files have been generated in *app/foo*
