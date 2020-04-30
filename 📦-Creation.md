@@ -4,12 +4,12 @@ For global installation
 appable new my-app
 ```
 
-For local installation
+For local installation using script
 
 ```bash
 npm run appable new my-app
 ```
-Or using npx
+For local installation using npx
 
 ```bash
 npx appable new my-app
