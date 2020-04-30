@@ -3,7 +3,8 @@
 * [Build](./📦-Build)
 * [Test](./📦-Test)
 
-[🚦 Router](./🚦-Router-usage)
+[🚦 Router](./🚦-Router)
+* [Usage](./🚦-Router-usage)
 
 🍰 Component
 * [Creation](./🍰-Component-creation)
