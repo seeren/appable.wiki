@@ -9,8 +9,13 @@ For local installation
 ```bash
 npm run appable new my-app
 ```
+Or using npx
 
-Move to created directory
+```bash
+npx appable new my-app
+```
+
+Then move to created directory
 
 ```bash
 cd my-app
