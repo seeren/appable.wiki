@@ -4,7 +4,7 @@ Lifecycle hooks are triggered for routed components
 export class FooComponent extends Component {
 
     constructor() {
-        super({ selector: "foo", template: template });
+        super({ selector: 'foo', template: template });
     }
 
     /**
