@@ -16,7 +16,6 @@ npm install -g appable
 
 ```bash
 appable new my-app
-
 cd my-app
 ```
 
@@ -33,6 +32,8 @@ appable generate component counter
 ```
 
 * Route the component
+
+**src/index.js**
 
 ```js
 RouterComponent
