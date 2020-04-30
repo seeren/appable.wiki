@@ -6,10 +6,10 @@
 [🚦 Router](./🚦-Router)
 * [Usage](./🚦-Router-usage)
 
-🍰 Component
+🍰 [Component](./🍰-Component)
 * [Creation](./🍰-Component-creation)
 * [Usage](./🍰-Component-usage)
-    * [Child](./🍰-Component-child)
+    * [Encapsulation](./🍰-Component-child)
     * [Template](./🍰-Component-template)
     * [Hook](./🍰-Component-hook)
 ___
