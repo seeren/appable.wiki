@@ -4,7 +4,7 @@ Components can embed childs
 export class FooComponent extends Component {
 
   constructor() {
-    super({ selector: "foo", template: template, components: [
+    super({ selector: 'foo', template: template, components: [
           new BarComponent,
           new BazComponent,
         ]
