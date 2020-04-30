@@ -16,14 +16,14 @@ Template use es6 strings with access to attributes and methods, he is updated if
 `Component` have at least a selector, template and style file
 
 ```js
-import { Component } from "appable";
-import template from "./foo.component.html";
-import "./foo.component.scss";
+import { Component } from 'appable';
+import template from './foo.component.html';
+import './foo.component.scss';
 
 export class FooComponent extends Component {
 
   constructor() {
-    super({ selector: "foo", template: template });
+    super({ selector: 'foo', template: template });
     this.counter = 0;
   }
 
