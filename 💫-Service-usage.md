@@ -28,11 +28,13 @@ FooService.notify();
 
 ### Subscribe/Unsubscribe for changes
 
+Service can **attach** or **detach** functions who are called when **notiy** is called
+
 ```js
 export class FooComponent extends Component {
 
     constructor() {
-        super({ selector: "foo", template: template });
+        super({ selector: 'foo', template: template });
     }
 
     observer(service) {
