@@ -13,7 +13,7 @@
     * [Template](./🍰-Component-template)
     * [Hook](./🍰-Component-hook)
 ___
-💫 Service
+💫 [Service](./💫-Service)
 * [Creation](./💫-Service-creation)
 * [Usage](./💫-Service-usage)
 ___
