@@ -2,6 +2,8 @@
 
 ### Associate a Component to an url
 
+**index.js**
+
 ```js
 RouterComponent
   .add('/foo', 'foo', FooComponent)
@@ -34,6 +36,8 @@ const route = RouterComponent.get();
 
 You can run the component you want but his selector have to be found in the index.html
 
+**www/index.html**
+
 ```html
 <html>
 <head></head>
@@ -45,12 +49,16 @@ You can run the component you want but his selector have to be found in the inde
 </html>
 ```
 
-Components will be rendered by the RouterComponent, his tag must exists in the entry point template
+Components will be rendered by the RouterComponent, `router` tag will be added at the end of the running component by default but he can be declared manually
+
+**src/app.component.js**
 
 ```html
 Hello app
-<!-- Router component -->
-<router></router>
+<main>
+    <!-- Router component -->
+    <router></router>
+</main>
 ```
 
 ___
