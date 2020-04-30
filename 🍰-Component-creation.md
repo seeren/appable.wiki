@@ -7,13 +7,13 @@ appable generate component foo
 For local installation using script
 
 ```bash
-npm run appable new my-app
+npm run appable generate component foo
 ```
 
 For local installation using npx
 
 ```bash
-npx appable new my-app
+npx appable generate component foo
 ```
 
 Following files have been generated in *app/foo*
