@@ -1,8 +1,6 @@
-<h1 align="center">Appable</h2>
+# Appable
 
-<p align="center">
- Appable is JavaScript Library for building user interfaces and scale them effectively 
-</p>
+Appable is JavaScript Library for building user interfaces and scale them effectively 
 
 ## Getting started
 
