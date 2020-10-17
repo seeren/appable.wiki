@@ -1,40 +1,25 @@
 # Appable
 
-Appable is JavaScript Library for building user interfaces and scale them effectively 
+Appable is a JavaScript Framework to build user interfaces and scale them effectively 
 
-## Getting started
+## Table of content
+___
 
-* Install appable
+* [📦 Project](./📦-Project)
+   * [Creation](./📦-Creation)
+   * [Build](./📦-Build)
+   * [Test](./📦-Test)
+* [🚦 Router](./🚦-Router)
+    * [Usage](./🚦-Router-usage)
+* [🍰 Component](./🍰-Component)
+    * [Creation](./🍰-Component-creation)
+    * [Usage](./🍰-Component-usage)
+        * [Encapsulation](./🍰-Component-child)
+        * [Template](./🍰-Component-template)
+        * [Hook](./🍰-Component-hook)
+* [💫 Service](./💫-Service)
+    * [Creation](./💫-Service-creation)
+    * [Usage](./💫-Service-usage)
+* [📜 Scripts](./📜-Scripts)
 
-```bash
-npm install -g appable
-```
-
-* Create a new app
-
-```bash
-appable new my-app
-cd my-app
-```
-
-* Run the app
-
-```bash
-npm start
-```
-
-* Generate a component
-
-```js
-appable generate component counter
-```
-
-* Route the component
-
-**src/index.js**
-
-```js
-RouterComponent
-  .add('/count', 'counter', CounterComponent)
-  .run(new AppComponent)
-```
+___
