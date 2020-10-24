@@ -2,7 +2,6 @@
 
 Appable is a JavaScript Framework to build user interfaces and scale them effectively 
 
-## Table of content
 ___
 
 * [📦 Project](./📦-Project)
