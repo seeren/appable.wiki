@@ -4,7 +4,7 @@
 <h1>${ counter}</h1>
 ```
 
-###Event binding
+### Event binding
 
 Template is updated when an event return a value
 
