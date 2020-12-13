@@ -13,7 +13,7 @@ Template is updated when an event return a value
 ```
 
 ```html
-<h1 onclick="increment(${ counter})">Hello</h1>
+<h1 onclick="increment(${ counter })">Hello</h1>
 ```
 ### Conditionnal: use [ternary](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_Operator=operator) or [logical operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Logical_Operators)
 
