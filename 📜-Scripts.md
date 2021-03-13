@@ -1,7 +1,7 @@
 | Script | Feature |
 :---------------|:---------------|
 | npm run start | *Start to dev* |
-| npm run appable| *Run babel-skeleton for generate component or service* |
+| npm run appable| *Run appable for generate component or service* |
 | npm run dev | *Build entry points and watch* |
 | npm run build | *Build* |
 | npm run cordova | *Run cordova* |
