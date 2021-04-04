@@ -1,21 +1,8 @@
 Table of content
 ___
 
-* [📦 Project](./📦-Project)
-   * [Creation](./📦-Creation)
-   * [Build](./📦-Build)
-   * [Test](./📦-Test)
-* [🚦 Router](./🚦-Router)
-    * [Usage](./🚦-Router-usage)
-* [🍰 Component](./🍰-Component)
-    * [Creation](./🍰-Component-creation)
-    * [Usage](./🍰-Component-usage)
-        * [Encapsulation](./🍰-Component-child)
-        * [Template](./🍰-Component-template)
-        * [Hook](./🍰-Component-hook)
-* [💫 Service](./💫-Service)
-    * [Creation](./💫-Service-creation)
-    * [Usage](./💫-Service-usage)
-* [📜 Scripts](./📜-Scripts)
-
+* [📦 Project](https://github.com/seeren/appable/blob/master/src/README.md)
+* [🍰 Component](https://github.com/seeren/appable/blob/master/src/components/README.md)
+* [🚦 Router](https://github.com/seeren/appable/blob/master/src/components/README.md#router)
+* [💫 Service](https://github.com/seeren/appable/blob/master/src/services/README.md)
 ___
