@@ -5,12 +5,12 @@ Appable is a Javascript Micro Framework to Build and Scale User Interfaces
 </p>
 
 <p align="center">
-<a href="https://travis-ci.org/seeren/appable"><img src="https://travis-ci.org/seeren/appable.svg?branch=master" alt="Build"></a>
+<a href="https://travis-ci.com/github/seeren/appable"><img src="https://travis-ci.org/seeren/appable.svg?branch=master" alt="Build"></a>
 <a href="https://coveralls.io/github/seeren/appable?branch=master"><img src="https://coveralls.io/repos/github/seeren/appable/badge.svg?branch=master" alt="Coverage"></a>
 <a href="https://www.npmjs.com/package/appable"><img src="https://img.shields.io/npm/dt/appable.svg" alt="Download"></a>
 <a href="https://www.npmjs.com/package/appable"><img src="https://img.shields.io/npm/v/appable.svg" alt="Version"></a>
 <a href="./LICENSE"><img src="https://img.shields.io/npm/l/appable.svg" alt="Version"></a>
-<a href="https://www.codacy.com/manual/seeren/appable?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=seeren/appable&amp;utm_campaign=Badge_Grade"><img src="https://api.codacy.com/project/badge/Grade/5de3e97bcbe74350a5a6c47b99b4b735" alt="Build"></a>
+<a href="https://www.codacy.com/gh/seeren/appable/dashboard?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=seeren/appable&amp;utm_campaign=Badge_Grade"><img src="https://app.codacy.com/project/badge/Grade/1ee1bd19de0c4438bfd50b7d853d9e32" alt="Build"></a>
 </p>
 
 ## Install
@@ -35,7 +35,7 @@ cd my-app
 npm start
 ```
 
-___
+* * *
 
 ## Generate Component
 
@@ -91,13 +91,13 @@ RouterComponent
   .run(new AppComponent)
 ```
 
-___
+* * *
 
 ## 📘 Documentation
 
-Read the documentation to learn about build, component, template,service and router usages: [https://github.com/seeren/appable/wiki](https://github.com/seeren/appable/wiki)
+Read the documentation to learn about build, component, template,service and router usages: <https://github.com/seeren/appable/wiki>
 
-___
+* * *
 
 ## ©️ License
 
